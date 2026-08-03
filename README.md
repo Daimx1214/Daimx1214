@@ -1,4 +1,4 @@
-# Software Engineer • .NET Developer • Competitive Programmer 
+# Software Engineer • .NET Developer • Competitive Programmer
 
 <div align="center">
 
