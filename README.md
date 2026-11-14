@@ -15,7 +15,6 @@
 
 </div>
 
-Find **Daim Ali** on LinkedIn: [Daim Ali — LinkedIn](https://www.linkedin.com/in/daimx1214/)
 
 ---
 
