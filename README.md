@@ -14,6 +14,7 @@
 <img src="https://komarev.com/ghpvc/?username=DaimAli&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views"/>
 
 </div>
+
 Find **Daim Ali** on LinkedIn: [Daim Ali — LinkedIn](https://www.linkedin.com/in/daimx1214/)
 
 ---
