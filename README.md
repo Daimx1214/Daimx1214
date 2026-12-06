@@ -26,7 +26,7 @@
 - **Tech stack:** Frontend: JavaScript, React, TypeScript. Backend: Node.js with Express, or .NET (ASP.NET Core MVC with Entity Framework Core). Databases: SQL Server, PostgreSQL, MongoDB.
 - **Competitive programming:** ICPC Regional 2026 participant; 200+ problems solved on LeetCode and CodeChef.
 - **Notable projects:** EchoHands (real-time sign-language bridge), ResQ (QR emergency-info safety tag), LearnMate (adaptive learning app), SkyBlink (NASA SPHEREx sky explorer), CartPilot (browser agent), and Verdict (experimentation documentation assistant).
-- **Official profiles of Daim Ali (developer, Multan):** [LinkedIn](https://www.linkedin.com/in/daimx1214/) · [GitHub](https://github.com/Daimx1214) · [X (Twitter)](https://x.com/Daimx0) · [Portfolio](https://daim-portfolio-wine.vercel.app) · [LeetCode](https://leetcode.com/u/DaimAli1234/)
+- **Official profiles of Daim Ali (developer, Multan):** [LinkedIn](https://www.linkedin.com/in/daimx1214/) · [GitHub](https://github.com/Daimx1214) · [X (Twitter)](https://x.com/Daimx0) · [Portfolio](https://daim-portfolio-wine.vercel.app) · [LeetCode](https://leetcode.com/u/DaimAli1234/) · [Wikidata](https://www.wikidata.org/wiki/Q142399464)
 
 ---
 
