@@ -1,236 +1,115 @@
-# Software Engineer • .NET Developer • Competitive Programmer
-
 <div align="center">
- 
-# 👋 Hi, I'm Daim Ali
 
-### Software Engineer | Competitive Programmer | .NET Developer | Startup Enthusiast
+# Hi, I'm Daim Ali 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/daimx1214/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-%23ffb51e?style=for-the-badge\&logo=leetcode\&labelColor=black)](https://leetcode.com/u/DaimAli1234/)
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2?style=for-the-badge\&logo=twitter\&logoColor=white)](https://x.com/Daimx0)
-[![Resume](https://img.shields.io/badge/Resume-Download-green?style=for-the-badge)](https://drive.google.com/file/d/1D8VOe2j5BZa850M0Pc4smoUoC5ERyQYI/view?usp=sharing)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C6FF00&background=0D111700&center=true&vCenter=true&width=720&lines=Full+Stack+Developer;ASP.NET+Core+%26+C%23+%7C+React+%26+TypeScript;Node.js+%26+Express+%7C+WordPress+%26+SEO;Open+to+Remote+Work)](https://github.com/Daimx1214)
 
-<img src="https://komarev.com/ghpvc/?username=DaimAli&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daimx1214)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-C6FF00?style=for-the-badge&logo=vercel&logoColor=black)](https://daim-portfolio-wine.vercel.app)
+[![Fiverr](https://img.shields.io/badge/Fiverr-Hire%20Me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://fiverr.com/daimx1214)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daimx1214@gmail.com)
+
+<img src="https://komarev.com/ghpvc/?username=Daimx1214&label=Profile%20Views&color=C6FF00&style=flat" alt="Profile views" />
 
 </div>
 
+---
+
+## About Me
+
+I'm a **full stack developer** and **BS Computer Science** student at **MNS University of Agriculture, Multan** (2024–2028, CGPA **3.88/4.00**), based in **Multan, Pakistan** and open to remote work worldwide.
+
+- 🔭 Building web applications with **ASP.NET Core / C#** and **React / TypeScript**
+- 🌱 Also working with **Node.js / Express**, **WordPress** and **SEO** for business websites
+- 🤖 Hackathon builder — AI agents, fine-tuned small language models, and accessibility tools
+- 🏆 **ICPC Regional 2026** participant · **200+** problems solved on LeetCode & CodeChef
+- 💬 Ask me about full stack development, .NET, React, or WordPress websites
+- 📫 Reach me at **daimx1214@gmail.com**
 
 ---
 
-# Daim Ali — Quick Facts
-
-**Daim Ali** is a full-stack web developer and software engineering student from Multan, Punjab, Pakistan. He is studying BS Computer Science at MNS University of Agriculture, Multan (2024–2028, CGPA 3.88/4.00).
-
-- **What Daim Ali does:** He builds websites and web applications for businesses and clients worldwide through Softtrump (softtrump.com), and develops software projects in React, TypeScript, Node.js, and ASP.NET Core.
-- **Tech stack:** Frontend: JavaScript, React, TypeScript. Backend: Node.js with Express, or .NET (ASP.NET Core MVC with Entity Framework Core). Databases: SQL Server, PostgreSQL, MongoDB.
-- **Competitive programming:** ICPC Regional 2026 participant; 200+ problems solved on LeetCode and CodeChef.
-- **Notable projects:** EchoHands (real-time sign-language bridge), ResQ (QR emergency-info safety tag), LearnMate (adaptive learning app), SkyBlink (NASA SPHEREx sky explorer), CartPilot (browser agent), and Verdict (experimentation documentation assistant).
-- **Official profiles of Daim Ali (developer, Multan):** [LinkedIn](https://www.linkedin.com/in/daimx1214/) · [GitHub](https://github.com/Daimx1214) · [X (Twitter)](https://x.com/Daimx0) · [Portfolio](https://daim-portfolio-wine.vercel.app) · [LeetCode](https://leetcode.com/u/DaimAli1234/) · [WeMakeDevs](https://www.wemakedevs.org/daimx1214) · [Wikidata](https://www.wikidata.org/wiki/Q142399464)
-
----
-
-#  About Me
-
-🎓 BS Computer Science Student at **MNS University of Agriculture, Multan**
-
-⭐ Current GPA: **3.88 / 4.00**
-
-🥇 Participated in **15+ Startup and Programming Competitions**
-
-🏆 **ICPC Regional 2026 Participant**
-
-💻 Competitive Programmer with **200+ solved problems** on LeetCode and CodeChef
-
-🚀 Passionate about **Software Engineering, Backend Development, and Startups**
-
-🧠 Currently focusing on:
-
-* Data Structures & Algorithms
-* Competitive Programming
-* ASP.NET Core Development
-* Software Architecture
-* Full Stack Development
-
----
-
-# 🏆 Competitive Programming
-
-### Platforms
-
-* 🔥 LeetCode
-* 🔥 CodeChef
-
-### Achievements
-
-✅ Solved **200+ Problems**
-
-✅ Participated in **10+ Programming Contests**
-
-✅ ICPC Regional 2026 Participant
-
-# Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,cs,js,python" />
-</p>
-
-* C
-* C++
-* C#
-* JavaScript
-* Python
-* SQL
-
----
-
-# Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
-</p>
-
-### Technologies
-
-* HTML5
-* CSS3
-* JavaScript
-* React.js
-* Tailwind CSS
-* Responsive Design
-
----
-
-# Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=dotnet,cs" />
-</p>
-
-### Technologies
-
-* ASP.NET Core 8
-* ASP.NET MVC
-* Entity Framework Core
-* LINQ
-* ADO.NET
-* Authentication & Authorization
-* Swagger
-
----
-
-# Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb " />
-</p>
-
-### Database Technologies
-
-* SQL Server
-* MySQL
-* PostgreSQL
-* MongoDB
-* Entity Framework Core
-* Database Design
-* Query Optimization
-* Stored Procedures
-* Database Migrations
-
----
-
-# Software Engineering
-
-### Concepts
-
-* Object-Oriented Programming (OOP)
-* SOLID Principles
-* Design Patterns
-* Clean Architecture
-* Repository Pattern
-* Dependency Injection
-* MVC Architecture
-
----
-
-# Artificial Intelligence & Computer Vision
-
-### Technologies
-
-* Python
-* Machine Learning Fundamentals
-* OpenCV
-* NLP
-
----
-
-# 🛠 Developer Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
-</p>
-
-### Tools
-
-* Git
-* GitHub
-* VS Code
-* Visual Studio 2022
-* SQL Server Management Studio
-* Swagger
-
----
-
-# Certifications
-
-🥈 5th Position — ICPC Regional Programming Competition 2026
-
-🥉 7th Position — AWS Hackathon 2026
-
-🏅 Harvard CS50x Puzzle Certificate
-
-🏅 Microsoft Office Specialist
-
-🏅 Softec'26
-
-🏅 Brandscape'26 Certificate of Appreciation
-
----
-
-# GitHub Statistics
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=daimx1214&theme=github_dark" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daimx1214&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=daimx1214&theme=github_dark" />
-</p>
-
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=DaimAli&theme=tokyonight" />
-</p>
-
-
----
-
-# 2026 Goals
-
-* 🏗 Build Production-Level SaaS Applications
-* ☁ Learn Cloud Computing
-* 🏆 Become Expert Competitive Programmer
-* 💼 Become Professional Software Engineer
-* 📚 Master System Design & Software Architecture
-* 🚀 Launch My Own Startup
-
----
+## Tech Stack
 
 <div align="center">
 
-### ⭐ "Code. Build. Learn. Repeat."
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=cs,js,ts,python,cpp,c,html,css" alt="Languages" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite,wordpress" alt="Frontend" />
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,postgres,mongodb,mysql" alt="Backend and databases" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman,vercel" alt="Tools" />
+
+</div>
+
+| Area | Technologies |
+|---|---|
+| Frontend | JavaScript, TypeScript, React, Tailwind CSS, HTML5, CSS3 |
+| Backend | ASP.NET Core, C#, Entity Framework Core, Node.js, Express |
+| Databases | SQL Server, PostgreSQL, MongoDB, MySQL |
+| CMS & Growth | WordPress, Elementor, SEO |
+| Concepts | OOP, SOLID, Design Patterns, Clean Architecture, DSA |
+
+---
+
+## Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [EchoHands](https://github.com/Daimx1214/echohands) | Real-time sign-language communication bridge | TypeScript |
+| [CartPilot](https://github.com/Daimx1214/cartpilot) | Unattended restocking browser agent (Agentware) | Python |
+| [LoopTor](https://github.com/Daimx1214/looptor) | LoRA fine-tune of Qwen3-1.7B that cuts reasoning loops | Python, LoRA |
+| [Pehchan Guard](https://github.com/Daimx1214/pehchan-guard) | Small fine-tuned model that removes personal information from text | Python, Qwen3 |
+| [Learnify AI](https://github.com/Daimx1214/learnify-ai) | Turns paragraphs into structured knowledge (STEM2Connect) | JavaScript |
+| [TeamForge](https://github.com/Daimx1214/hack4hack-team-formation) | Race-proof hackathon team formation with atomic seat joins | JavaScript |
+| [MediBill](https://github.com/Daimx1214/medibill) | Pharmacy sale/purchase billing application | JavaScript |
+| [.NET Learning Journey](https://github.com/Daimx1214/dotnet-learning-journey) | Daily C#, ASP.NET Core, EF Core & SQL notes with runnable examples | C#, .NET |
+| [Portfolio](https://daim-portfolio-wine.vercel.app) | My portfolio website with projects and certificates | React, Vite |
+
+---
+
+## Hackathon Highlights
+
+- 🚀 **NASA Space Apps** — SkyBlink, exploring real NASA SPHEREx sky imagery
+- 🤖 **Agentware 2026** — CartPilot, an unattended browser agent for restocking
+- 🧠 **Qwen Local Hackathon** — LoopTor, a locally fine-tuned Qwen3-1.7B model
+- 👐 **Kiroween** — EchoHands, a real-time sign-language communication bridge
+- 🎓 **STEM2Connect** — Learnify AI, turning paragraphs into knowledge
+- 🏆 **ICPC Regional 2026** participant
+
+---
+
+## GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Daimx1214&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img src="https://streak-stats.demolab.com?user=Daimx1214&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daimx1214&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+</div>
+
+---
+
+## Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-daimx1214-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daimx1214)
+[![Fiverr](https://img.shields.io/badge/Fiverr-daimx1214-1DBF73?style=flat-square&logo=fiverr&logoColor=white)](https://fiverr.com/daimx1214)
+[![Portfolio](https://img.shields.io/badge/Portfolio-daim--portfolio--wine.vercel.app-C6FF00?style=flat-square&logo=vercel&logoColor=black)](https://daim-portfolio-wine.vercel.app)
+[![X](https://img.shields.io/badge/X-@Daimx0-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Daimx0)
+[![Email](https://img.shields.io/badge/Email-daimx1214@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:daimx1214@gmail.com)
+
+**Code. Build. Learn. Repeat.**
 
 </div>
