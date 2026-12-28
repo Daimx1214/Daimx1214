@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="352" viewBox="0 0 1200 352" fill="none" role="img">
+<title>Terminal - about Daim Ali</title>
+<rect x=".5" y=".5" width="1199" height="351" rx="16" fill="#FFFFFF" stroke="#D8E3C4"/>
+<path d="M0 16A16 16 0 0 1 16 0h1168a16 16 0 0 1 16 16v30H0z" fill="#F6F8FA"/>
+<line x1="0" y1="46" x2="1200" y2="46" stroke="#D8E3C4"/>
+<circle cx="26" cy="23" r="6" fill="#FF5F57" opacity=".9"/>
+<circle cx="48" cy="23" r="6" fill="#FEBC2E" opacity=".9"/>
+<circle cx="70" cy="23" r="6" fill="#28C840" opacity=".9"/>
+<text x="600.0" y="28" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#57606A">daim@multan: ~/profile</text>
+<defs>
+<clipPath id="l0"><rect x="26" y="67" height="26" width="0"><animate attributeName="width" values="0;0;82;82;0" keyTimes="0.0000;0.0250;0.0825;0.9450;1.0000" dur="20.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="l1"><rect x="26" y="96" height="26" width="0"><animate attributeName="width" values="0;0;461;461;0" keyTimes="0.0000;0.1025;0.1600;0.9450;1.0000" dur="20.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="l2"><rect x="26" y="125" height="26" width="0"><animate attributeName="width" values="0;0;154;154;0" keyTimes="0.0000;0.1800;0.2375;0.9450;1.0000" dur="20.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="l3"><rect x="26" y="154" height="26" width="0"><animate attributeName="width" values="0;0;488;488;0" keyTimes="0.0000;0.2575;0.3150;0.9450;1.0000" dur="20.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="l4"><rect x="26" y="183" height="26" width="0"><animate attributeName="width" values="0;0;515;515;0" keyTimes="0.0000;0.3350;0.3925;0.9450;1.0000" dur="20.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="l5"><rect x="26" y="212" height="26" width="0"><animate attributeName="width" values="0;0;533;533;0" keyTimes="0.0000;0.4125;0.4700;0.9450;1.0000" dur="20.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="l6"><rect x="26" y="241" height="26" width="0"><animate attributeName="width" values="0;0;154;154;0" keyTimes="0.0000;0.4900;0.5475;0.9450;1.0000" dur="20.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="l7"><rect x="26" y="270" height="26" width="0"><animate attributeName="width" values="0;0;614;614;0" keyTimes="0.0000;0.5675;0.6250;0.9450;1.0000" dur="20.0s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<g clip-path="url(#l0)"><text x="30" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" xml:space="preserve">
+<tspan fill="#3F6212">$ </tspan>
+<tspan fill="#1F2328">whoami</tspan>
+</text></g>
+<g clip-path="url(#l1)"><text x="30" y="115" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" xml:space="preserve">
+<tspan fill="#57606A">Daim Ali - Full Stack Developer / Multan, Pakistan</tspan>
+</text></g>
+<g clip-path="url(#l2)"><text x="30" y="144" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" xml:space="preserve">
+<tspan fill="#3F6212">$ </tspan>
+<tspan fill="#1F2328">cat stack.json</tspan>
+</text></g>
+<g clip-path="url(#l3)"><text x="30" y="173" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" xml:space="preserve">
+<tspan fill="#57606A">{ </tspan>
+<tspan fill="#3F6212">"backend"</tspan>
+<tspan fill="#57606A">: </tspan>
+<tspan fill="#65A30D">"ASP.NET Core / C# / EF Core / Node.js"</tspan>
+<tspan fill="#57606A">,</tspan>
+</text></g>
+<g clip-path="url(#l4)"><text x="30" y="202" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" xml:space="preserve">
+<tspan fill="#57606A">  </tspan>
+<tspan fill="#3F6212">"frontend"</tspan>
+<tspan fill="#57606A">: </tspan>
+<tspan fill="#65A30D">"React / Next.js / TypeScript / Tailwind"</tspan>
+<tspan fill="#57606A">,</tspan>
+</text></g>
+<g clip-path="url(#l5)"><text x="30" y="231" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" xml:space="preserve">
+<tspan fill="#57606A">  </tspan>
+<tspan fill="#3F6212">"cms_seo"</tspan>
+<tspan fill="#57606A">: </tspan>
+<tspan fill="#65A30D">"WordPress / Elementor / WooCommerce / CWV"</tspan>
+<tspan fill="#57606A"> }</tspan>
+</text></g>
+<g clip-path="url(#l6)"><text x="30" y="260" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" xml:space="preserve">
+<tspan fill="#3F6212">$ </tspan>
+<tspan fill="#1F2328">./status --now</tspan>
+</text></g>
+<g clip-path="url(#l7)"><text x="30" y="289" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" xml:space="preserve">
+<tspan fill="#3F6212">&gt; </tspan>
+<tspan fill="#57606A">open to remote roles &amp; freelance / CGPA 3.88 / ICPC Regional 2026</tspan>
+</text></g>
+<rect x="30" y="72" width="9" height="17" fill="#3F6212" opacity=".9"><animate attributeName="x" values="30;30;102;30;481;30;174;30;508;30;535;30;553;30;174;30;634;30;30" keyTimes="0.0000;0.0250;0.0825;0.1025;0.1600;0.1800;0.2375;0.2575;0.3150;0.3350;0.3925;0.4125;0.4700;0.4900;0.5475;0.5675;0.6250;0.9475;1.0000" dur="20.0s" repeatCount="indefinite"/><animate attributeName="y" values="72;72;101;130;159;188;217;246;275;275" keyTimes="0.0000;0.0250;0.1025;0.1800;0.2575;0.3350;0.4125;0.4900;0.5675;1.0000" calcMode="discrete" dur="20.0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".95;.95;0;0" keyTimes="0;.5;.5;1" dur="1s" repeatCount="indefinite"/></rect></svg>
