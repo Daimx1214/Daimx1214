@@ -157,11 +157,21 @@ def footer(c):
 <g stroke="{c['accent']}" stroke-width="2" opacity=".6" stroke-linecap="round"><path d="M28 52V28h26"/><path d="M{W-28} {H-52}v24h-26"/><animate attributeName="opacity" values=".25;.75;.25" dur="4.5s" repeatCount="indefinite"/></g>
 </g></svg>'''
 
+def proof(c):
+    W,H=1200,150
+    items=[("3.88 / 4.00","CGPA \u00b7 BS CS, MNSUAM"),("ICPC 2026","Regional participant"),("200+","LeetCode & CodeChef problems"),("2 live sites","WordPress client work")]
+    cells=""
+    for i,(big,small) in enumerate(items):
+        x=24+i*294
+        cells+=f'<g opacity="0"><animate attributeName="opacity" values="0;1" begin="{0.25+i*0.35}s" dur="0.7s" fill="freeze"/><rect x="{x}" y="24" width="270" height="102" rx="14" fill="{c["panel"]}" stroke="{c["line"]}"/><rect x="{x}" y="24" width="4" height="102" rx="2" fill="{c["accent"]}"><animate attributeName="opacity" values=".35;1;.35" dur="3s" begin="{i*0.5}s" repeatCount="indefinite"/></rect><text x="{x+28}" y="72" font-family="{SANS}" font-size="31" font-weight="800" fill="{c["text"]}">{esc(big)}</text><text x="{x+28}" y="100" font-family="{MONO}" font-size="12.5" letter-spacing=".6" fill="{c["muted"]}">{esc(small)}</text></g>'
+    return f"{head(W,H)}<title>Proof points</title><rect width=\"{W}\" height=\"{H}\" rx=\"16\" fill=\"{c['bg0']}\" stroke=\"{c['line']}\"/>{cells}</svg>"
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     for theme, colors in THEMES.items():
         for name, builder in [("hero", hero), ("terminal", terminal), ("marquee", marquee),
-                              ("divider", divider), ("footer", footer)]:
+                              ("divider", divider), ("footer", footer), ("proof", proof)]:
             path = os.path.join(OUT, f"{name}-{theme}.svg")
             with open(path, "w", encoding="utf-8") as fh:
                 fh.write(builder(colors))
