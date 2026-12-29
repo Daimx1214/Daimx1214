@@ -95,6 +95,13 @@ Notes on .NET, web development and SEO on [DEV](https://dev.to/daimx1214) and [H
 - **Honorable Mention** — STEM2Connect AI Hackathon 2026 (Learnify AI)
 - **CGPA 3.88 / 4.00** — BS Computer Science, MNS University of Agriculture, Multan
 
+## Latest writing
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+More on [DEV](https://dev.to/daimx1214) and [Hashnode](https://hashnode.com/@daimali).
+
 <div align="center">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Daimx1214/Daimx1214/main/assets/divider-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Daimx1214/Daimx1214/main/assets/divider-light.svg" /><img width="100%" src="https://raw.githubusercontent.com/Daimx1214/Daimx1214/main/assets/divider-dark.svg" alt="" /></picture>
@@ -107,6 +114,14 @@ Notes on .NET, web development and SEO on [DEV](https://dev.to/daimx1214) and [H
 <br/>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Daimx1214&hide_border=true&background=0D1117&ring=C6FF00&fire=C6FF00&currStreakLabel=C6FF00&currStreakNum=FFFFFF&sideLabels=C6FF00&sideNums=FFFFFF&dates=8B949E" /><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Daimx1214&hide_border=true&background=FFFFFF&ring=3F6212&fire=3F6212&currStreakLabel=3F6212&currStreakNum=24292F&sideLabels=3F6212&sideNums=24292F&dates=57606A" /><img src="https://streak-stats.demolab.com?user=Daimx1214&hide_border=true&background=0D1117&ring=C6FF00&fire=C6FF00&currStreakLabel=C6FF00&currStreakNum=FFFFFF&sideLabels=C6FF00&sideNums=FFFFFF&dates=8B949E" alt="GitHub streak" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Daimx1214/Daimx1214/output/github-snake-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Daimx1214/Daimx1214/output/github-snake.svg" /><img width="100%" src="https://raw.githubusercontent.com/Daimx1214/Daimx1214/output/github-snake.svg" alt="Contribution snake" /></picture>
+
+<details><summary><b>3D contribution skyline</b></summary><br/>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Daimx1214/Daimx1214/main/profile-3d-contrib/profile-night-green.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Daimx1214/Daimx1214/main/profile-3d-contrib/profile-green-animate.svg" /><img width="100%" src="https://raw.githubusercontent.com/Daimx1214/Daimx1214/main/profile-3d-contrib/profile-green-animate.svg" alt="3D contribution skyline" /></picture>
+
+</details>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Daimx1214/Daimx1214/main/assets/footer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Daimx1214/Daimx1214/main/assets/footer-light.svg" /><img width="100%" src="https://raw.githubusercontent.com/Daimx1214/Daimx1214/main/assets/footer-dark.svg" alt="Let's build something great" /></picture>
 
