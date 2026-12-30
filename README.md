@@ -98,6 +98,7 @@ Notes on .NET, web development and SEO on [DEV](https://dev.to/daimx1214) and [H
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [I Built a QR Emergency Tag That Protects Your Privacy: ResQ](https://dev.to/daimx1214/i-built-a-qr-emergency-tag-that-protects-your-privacy-resq-1fkp)
 - [I Built a Sign-Language Bridge at a Hackathon: EchoHands](https://dev.to/daimx1214/i-built-a-sign-language-bridge-at-a-hackathon-echohands-252n)
 - [Hi, I&#39;m Daim Ali, a Full-Stack Developer from Pakistan](https://dev.to/daimx1214/hi-im-daim-ali-a-full-stack-developer-from-pakistan-1jim)
 <!-- BLOG-POST-LIST:END -->
