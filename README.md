@@ -1,4 +1,4 @@
-<p align="center"><samp><a href="https://daim-portfolio-wine.vercel.app">portfolio</a> · <a href="https://www.linkedin.com/in/daimx1214">linkedin</a> · <a href="https://www.fiverr.com/daimx1214">fiverr</a> · <a href="https://dev.to/daimx1214">dev.to</a> · <a href="https://hashnode.com/@daimali">hashnode</a> · <a href="mailto:daimx1214@gmail.com">email</a></samp></p>
+<p align="center"><samp><a href="https://daim-portfolio-wine.vercel.app">portfolio</a> · <a href="https://www.linkedin.com/in/daimx1214">linkedin</a> · <a href="https://www.fiverr.com/daimx1214">fiverr</a> · <a href="https://dev.to/daimx1214">dev.to</a> · <a href="https://hashnode.com/@daimali">hashnode</a> · <a href="https://linktr.ee/Daimx1214">linktree</a> · <a href="mailto:daimx1214@gmail.com">email</a></samp></p>
 
 <div align="center">
 
